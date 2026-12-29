@@ -1,4 +1,6 @@
-# Sanchit Sharma
+<p align="center">
+  <img src="./assets/sakura.svg" alt="Sanchit Sharma — Android developer" width="100%">
+</p>
 
 I make Android apps, mostly [VersCall](https://github.com/07essi/VersCall) — it lets you use a fiber landline number from your phone. I also build small tools for music and Discord.
 
