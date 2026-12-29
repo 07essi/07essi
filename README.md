@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7C5,50:F0ABFC,100:A78BFA&height=190&section=header&text=Sanchit%20Sharma&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=%E3%82%88%E3%81%86%E3%81%93%E3%81%9D%20%7C%20Android%20Developer%20%7C%20Building%20VersCall&descAlignY=58&descSize=16&animation=fadeIn" alt="Sanchit Sharma sakura header" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7C5,50:F0ABFC,100:A78BFA&height=190&section=header&text=Sanchit%20Sharma&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=youkoso%20%7C%20Android%20Developer%20%7C%20Building%20VersCall&descAlignY=58&descSize=16&animation=fadeIn" alt="Sanchit Sharma sakura header" width="100%">
 </p>
 
-<p align="center">🎀 🌸 ようこそ — welcome to my little corner of GitHub (✿◡‿◡) 🌸 🎀</p>
+<p align="center">🎀 🌸 youkoso — welcome to my little corner of GitHub (✿◡‿◡) 🌸 🎀</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=DB2777&center=true&vCenter=true&width=520&lines=Android+Developer;Building+VersCall;SIP+%C2%B7+VoIP+%C2%B7+Telecom" alt="Android Developer Building VersCall SIP VoIP Telecom">
@@ -27,7 +27,7 @@
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7C5,50:F0ABFC,100:A78BFA&height=24&section=header" alt="sakura divider" width="100%"></p>
 
-## 🎀 🌸 Featured Project — おすすめ 🍓
+## 🎀 🌸 Featured Project — osusume 🍓
 
 <p align="center"><img src="https://raw.githubusercontent.com/07essi/VersCall/main/assets/logo.png" alt="VersCall logo" width="96"></p>
 
@@ -45,7 +45,7 @@ Liquid-glass VoIP & HD video calling for Android — your fiber landline, in you
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7C5,50:F0ABFC,100:A78BFA&height=24&section=header" alt="sakura divider" width="100%"></p>
 
-## 🧋 ✨ What I Build — 開発 🐱
+## 🧋 ✨ What I Build — kaihatsu 🐱
 
 - 📱 **Native Android / Kotlin** — dialer, Telecom calling accounts, and system integration
 - ☎️ **SIP / VoIP & Telecom** — JioFiber, AirFiber, Airtel, BSNL, and generic SIP provisioning
@@ -54,7 +54,7 @@ Liquid-glass VoIP & HD video calling for Android — your fiber landline, in you
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7C5,50:F0ABFC,100:A78BFA&height=24&section=header" alt="sakura divider" width="100%"></p>
 
-## 🎨 🛠️ Tech Stack — 技術 🌈
+## 🎨 🛠️ Tech Stack — gijutsu 🌈
 
 <p align="center">
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin">
@@ -65,7 +65,7 @@ Liquid-glass VoIP & HD video calling for Android — your fiber landline, in you
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7C5,50:F0ABFC,100:A78BFA&height=24&section=header" alt="sakura divider" width="100%"></p>
 
-## 🐾 📊 GitHub Stats — 統計 (≧◡≦) ⭐
+## 🐾 📊 GitHub Stats — toukei (≧◡≦) ⭐
 
 <p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=07essi&theme=tokyonight" alt="Profile details"></p>
 
@@ -80,12 +80,12 @@ Liquid-glass VoIP & HD video calling for Android — your fiber landline, in you
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7C5,50:F0ABFC,100:A78BFA&height=24&section=header" alt="sakura divider" width="100%"></p>
 
-## 🚀 🚧 Currently Building — 開発中 🎈
+## 🚀 🚧 Currently Building — kaihatsu-chuu 🎈
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A855F7&center=true&vCenter=true&width=520&lines=VersCall+v1;Liquid+Glass+UI;Native+Android+Telecom" alt="VersCall v1 Liquid Glass UI Native Android Telecom"></p>
 
-VersCall v1 — bringing fiber landline calling to Android with a liquid-glass interface. 頑張ります！
+VersCall v1 — bringing fiber landline calling to Android with a liquid-glass interface. Ganbarimasu!
 
-<p align="center">🧸 🌸 ありがとう — thanks for visiting! (´｡• ᵕ •｡`) 🌸 🐱</p>
+<p align="center">🧸 🌸 arigatou — thanks for visiting! (´｡• ᵕ •｡`) 🌸 🐱</p>
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7C5,50:F0ABFC,100:A78BFA&height=120&section=footer&animation=fadeIn" alt="sakura footer" width="100%"></p>
