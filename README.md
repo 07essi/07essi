@@ -1,6 +1,10 @@
-# Sanchit Sharma
+<p align="center">
+  <img src="./assets/header.svg" alt="Sanchit Sharma — Android developer" width="100%">
+</p>
 
-I make Android apps. Most of my time goes into VersCall, an app that lets you use a fiber landline number from your phone. I also build small tools for music and Discord, usually because I wanted them myself.
+## About
+
+I make Android apps. Most of my time goes into **VersCall**, an app that lets you use a fiber landline number from your phone. I also build small tools for music and Discord, usually because I wanted them myself.
 
 ## Projects
 
@@ -18,4 +22,6 @@ I make Android apps. Most of my time goes into VersCall, an app that lets you us
 
 Kotlin and Android for apps, Rust when something needs to be fast, Python and Node.js for tools and bots. I run Linux.
 
-Right now I am working on VersCall — call quality, setup, and fixing the rough edges in the UI.
+## Currently
+
+Working on VersCall — call quality, setup, and fixing the rough edges in the UI.
