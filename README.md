@@ -21,6 +21,7 @@ I make Android apps, mostly [VersCall](https://github.com/07essi/VersCall) — i
 - [discord-rpc-suite](https://github.com/07essi/discord-rpc-suite) — tools for Discord Rich Presence. Node.js.
 - [jio-pc-dialer](https://github.com/07essi/jio-pc-dialer) — use a JioFiber landline from a Linux PC. C++/Qt, Python.
 - [chess-mcp](https://github.com/07essi/chess-mcp) — MCP server and browser extension for Chess.com and Lichess. Node.js.
+- [HLS-Downloader](https://github.com/07essi/HLS-Downloader) — self-hosted web app for downloading HLS streams you own or are allowed to download. TypeScript, ffmpeg.
 
 <p align="center">
   <img src="./assets/petals-crazy.svg" alt="" width="100%">
