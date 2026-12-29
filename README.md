@@ -36,12 +36,27 @@ Liquid-glass VoIP & HD video calling for Android — your fiber landline, in you
 <p align="center"><a href="https://github.com/07essi/VersCall">Repository</a> · <a href="https://07essi.github.io/VersCall/">Website</a> · <a href="https://github.com/07essi/VersCall/releases/tag/v1.0.0">Download v1.0.0</a></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/07essi/VersCall/main/assets/screenshots/01-welcome-glass-applock.png" alt="VersCall welcome" width="180">
-  <img src="https://raw.githubusercontent.com/07essi/VersCall/main/assets/screenshots/02-doctor-overview.png" alt="VersCall health doctor" width="180">
-  <img src="https://raw.githubusercontent.com/07essi/VersCall/main/assets/screenshots/05-connect-jiofiber.png" alt="Connect JioFiber" width="180">
+  <img src="https://raw.githubusercontent.com/07essi/VersCall/main/assets/screenshots/phone/01-welcome-glass.png" alt="VersCall welcome" width="180">
+  <img src="https://raw.githubusercontent.com/07essi/VersCall/main/assets/screenshots/phone/03-dial-dark.png" alt="VersCall health doctor" width="180">
+  <img src="https://raw.githubusercontent.com/07essi/VersCall/main/assets/screenshots/phone/08-doctor.png" alt="Connect JioFiber" width="180">
 </p>
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7C5,50:F0ABFC,100:A78BFA&height=24&section=header" alt="sakura divider" width="100%"></p>
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7C5,50:F0ABFC,100:A78BFA&height=24&section=header" alt="sakura divider" width="100%"></p>
+
+## 🚀 ✨ Projects & Releases — sakuhin 🌸
+
+| Project | Stack | What it does | Latest |
+|---|---|---|---|
+| **[VersCall](https://github.com/07essi/VersCall)** · [Site](https://07essi.github.io/VersCall/) | Kotlin · Rust · PJSIP | Liquid-glass VoIP & HD video calling for Android (`com.vers.call`) | [v1.0.0](https://github.com/07essi/VersCall/releases/tag/v1.0.0) |
+| **[Vers-Spotify](https://github.com/07essi/Vers-Spotify)** | Kotlin · Rust · GPL-3.0 | Customized BitChord fork (`com.music.vers`) with Spotify, Discord VR status & Rust core | [v1.10.1](https://github.com/07essi/Vers-Spotify/releases/tag/v1.10.1) |
+| **[MetaLens](https://github.com/07essi/MetaLens)** | Kotlin · Compose | Android camera HUD & EXIF/XMP metadata studio for Ray-Ban Meta & Oakley captures | [v1.0.0](https://github.com/07essi/MetaLens/releases/tag/v1.0.0) |
+| **[VersMusic](https://github.com/07essi/VersMusic)** | Python · PipeWire | Spotify OAuth PKCE desktop & web player with synced LRCLIB lyrics | [v1.0.0](https://github.com/07essi/VersMusic/releases/tag/v1.0.0) |
+| **[VersBot](https://github.com/07essi/VersBot)** | Python · WebSockets | Discord In-App Activity & music bot with party sync & synced lyrics | [v1.0.0](https://github.com/07essi/VersBot/releases/tag/v1.0.0) |
+| **[discord-rpc-suite](https://github.com/07essi/discord-rpc-suite)** | Node.js | Zero-dependency Discord Rich Presence web studio, status cycler & CLI | [v1.0.0](https://github.com/07essi/discord-rpc-suite/releases/tag/v1.0.0) |
+| **[jio-pc-dialer](https://github.com/07essi/jio-pc-dialer)** | C++/Qt · Python | Linux JioFiber LAN SIP landline dialer using PJSIP | [v1.0.0](https://github.com/07essi/jio-pc-dialer/releases/tag/v1.0.0) |
+| **[chess-mcp](https://github.com/07essi/chess-mcp)** | Node.js · MV3 | MCP server & browser extension for Chess.com / Lichess with AI coach overlays | [v1.0.0](https://github.com/07essi/chess-mcp/releases/tag/v1.0.0) |
 
 ## 🧋 ✨ What I Build — kaihatsu 🐱
 
