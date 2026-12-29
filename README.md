@@ -2,9 +2,15 @@
   <img src="./assets/sakura.svg" alt="Sanchit Sharma — Android developer" width="100%">
 </p>
 
+## 🌸 About
+
 I make Android apps, mostly [VersCall](https://github.com/07essi/VersCall) — it lets you use a fiber landline number from your phone. I also build small tools for music and Discord.
 
-## Projects
+<p align="center">
+  <img src="./assets/petals-divider.svg" alt="" width="100%">
+</p>
+
+## 🌸 Projects
 
 - [VersCall](https://github.com/07essi/VersCall) — fiber landline and video calls on Android. Kotlin, Rust, PJSIP.
 - [Vers-Spotify](https://github.com/07essi/Vers-Spotify) — music app based on BitChord, with Spotify and Discord support. Kotlin, Rust.
@@ -16,4 +22,14 @@ I make Android apps, mostly [VersCall](https://github.com/07essi/VersCall) — i
 - [jio-pc-dialer](https://github.com/07essi/jio-pc-dialer) — use a JioFiber landline from a Linux PC. C++/Qt, Python.
 - [chess-mcp](https://github.com/07essi/chess-mcp) — MCP server and browser extension for Chess.com and Lichess. Node.js.
 
+<p align="center">
+  <img src="./assets/petals-divider.svg" alt="" width="100%">
+</p>
+
+## 🌸 What I use
+
 Kotlin/Android for apps, Rust when it needs to be fast, Python and Node.js for tools. I run Linux. Currently working on VersCall call quality and setup.
+
+<p align="center">
+  <img src="./assets/sakura-footer.svg" alt="Thanks for visiting" width="100%">
+</p>
