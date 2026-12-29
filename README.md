@@ -1,16 +1,34 @@
-# Sanchit Sharma
+<h1 align="center">Sanchit Sharma</h1>
 
-Building VersCall — liquid-glass VoIP for Android (JioFiber, AirFiber, Airtel, BSNL & SIP). Android dev.
+<p align="center"><b>Android developer building VersCall — liquid-glass VoIP for Android.</b></p>
 
 ## Featured project
 
-### [VersCall](https://github.com/07essi/VersCall)
+<p align="center">
+  <a href="https://github.com/07essi/VersCall">
+    <img src="https://raw.githubusercontent.com/07essi/VersCall/main/assets/logo.png" alt="VersCall logo" width="96">
+  </a>
+</p>
 
-Liquid-glass VoIP calling for Android — your fiber landline, in your pocket. VersCall connects JioFiber, AirFiber, Airtel, BSNL, and any generic SIP provider with native Android Telecom integration, a Rust health doctor, six glass themes, and App Lock.
+<h3 align="center"><a href="https://github.com/07essi/VersCall">VersCall</a></h3>
 
-- **Repository:** [github.com/07essi/VersCall](https://github.com/07essi/VersCall)
-- **Website:** [07essi.github.io/VersCall](https://07essi.github.io/VersCall/)
-- **Latest release:** [VersCall v1.0.0](https://github.com/07essi/VersCall/releases/tag/v1.0.0)
+<p align="center">
+  Liquid-glass VoIP calling for Android — your fiber landline, in your pocket.<br>
+  Connects JioFiber, AirFiber, Airtel, BSNL, and any generic SIP provider, with native Android Telecom integration, a Rust health doctor, six glass themes, and App Lock.
+</p>
+
+<p align="center">
+  <a href="https://github.com/07essi/VersCall">Repository</a> ·
+  <a href="https://07essi.github.io/VersCall/">Website</a> ·
+  <a href="https://github.com/07essi/VersCall/releases/tag/v1.0.0">Latest release (v1.0.0)</a>
+</p>
+
+## What I build
+
+- **Native Android apps in Kotlin** — dialer, contacts, and calling experiences that feel built into the phone.
+- **SIP / VoIP and Android Telecom** — real calling accounts, default-dialer support, and provider provisioning.
+- **Rust core services** — native diagnostics, health checks, and automatic reconnect.
+- **Liquid-glass UI** — live glass themes with instant dark/light switching.
 
 ## Tech stack
 
@@ -18,4 +36,4 @@ Liquid-glass VoIP calling for Android — your fiber landline, in your pocket. V
 
 ## Currently building
 
-- **VersCall** — liquid-glass VoIP for Android, with auto router discovery for JioFiber and AirFiber, guided setup for Airtel and BSNL, and support for any SIP provider.
+- **VersCall v1** — liquid-glass VoIP for Android, with auto router discovery for JioFiber and AirFiber, guided setup for Airtel and BSNL, and support for any SIP provider.
