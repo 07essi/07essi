@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Sanchit Sharma, Android developer">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#070b1a"><animate attributeName="stop-color" values="#070b1a;#0b1030;#070b1a" dur="10s" repeatCount="indefinite"/></stop>
+<stop offset=".55" stop-color="#101736"><animate attributeName="stop-color" values="#101736;#1b1140;#101736" dur="10s" repeatCount="indefinite"/></stop>
+<stop offset="1" stop-color="#07131f"><animate attributeName="stop-color" values="#07131f;#062033;#07131f" dur="10s" repeatCount="indefinite"/></stop>
+</linearGradient>
+<linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#c7d2fe"/><stop offset="1" stop-color="#67e8f9"/>
+<animateTransform attributeName="gradientTransform" type="translate" values="-.35 0;.35 0;-.35 0" dur="7s" repeatCount="indefinite"/>
+</linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".10"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".03"/><stop offset="1" stop-color="#ffffff" stop-opacity=".07"/></linearGradient>
+<linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".55" stop-color="#818cf8"/><stop offset="1" stop-color="#e879f9"/></linearGradient>
+<filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="52"/></filter>
+<clipPath id="clip"><rect width="1200" height="360" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="360" fill="url(#bg)"/>
+<g filter="url(#blur)">
+<ellipse cx="190" cy="30" rx="320" ry="150" fill="#4f46e5" opacity=".5"><animate attributeName="cx" values="190;330;190" dur="14s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="1040" cy="330" rx="340" ry="160" fill="#0891b2" opacity=".42"><animate attributeName="cx" values="1040;900;1040" dur="16s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="820" cy="10" rx="260" ry="120" fill="#a21caf" opacity=".34"><animate attributeName="cy" values="10;70;10" dur="12s" repeatCount="indefinite"/></ellipse>
+</g>
+<g stroke="#ffffff" stroke-opacity=".04"><path d="M0,72 H1200 M0,144 H1200 M0,216 H1200 M0,288 H1200"/><path d="M200,0 V360 M400,0 V360 M600,0 V360 M800,0 V360 M1000,0 V360"/></g>
+<rect x="48" y="42" width="1104" height="276" rx="26" fill="url(#glass)" stroke="#ffffff" stroke-opacity=".20"/>
+<rect x="48" y="42" width="1104" height="1.5" fill="#ffffff" opacity=".45"/>
+<text x="96" y="112" font-family="Verdana, sans-serif" font-size="17" font-weight="700" letter-spacing="6" fill="#67e8f9">ANDROID DEVELOPER</text>
+<text x="92" y="190" font-family="Verdana, sans-serif" font-size="72" font-weight="800" fill="url(#name)">Sanchit Sharma</text>
+<rect x="96" y="212" width="240" height="4" rx="2" fill="url(#line)"/>
+<text x="96" y="256" font-family="Verdana, sans-serif" font-size="25" font-weight="600" fill="#e5e7eb">SIP calling, music software, refined interfaces</text>
+<text x="96" y="290" font-family="Verdana, sans-serif" font-size="18" fill="#9ca3c7">Kotlin · Rust · VoIP · Product engineering</text>
+<g transform="translate(930 92)">
+<circle r="86" fill="none" stroke="url(#line)" stroke-width="1.5" stroke-opacity=".55" stroke-dasharray="6 10"><animateTransform attributeName="transform" type="rotate" values="0;360" dur="36s" repeatCount="indefinite"/></circle>
+<circle r="62" fill="#ffffff" fill-opacity=".05" stroke="#ffffff" stroke-opacity=".22"/>
+<g fill="url(#line)">
+<rect x="-42" y="-18" width="8" height="36" rx="4"><animate attributeName="height" values="22;52;22" dur="1.6s" repeatCount="indefinite"/><animate attributeName="y" values="-11;-26;-11" dur="1.6s" repeatCount="indefinite"/></rect>
+<rect x="-24" y="-30" width="8" height="60" rx="4"><animate attributeName="height" values="60;28;60" dur="1.9s" repeatCount="indefinite"/><animate attributeName="y" values="-30;-14;-30" dur="1.9s" repeatCount="indefinite"/></rect>
+<rect x="-6" y="-14" width="8" height="28" rx="4"><animate attributeName="height" values="28;64;28" dur="1.45s" repeatCount="indefinite"/><animate attributeName="y" values="-14;-32;-14" dur="1.45s" repeatCount="indefinite"/></rect>
+<rect x="12" y="-26" width="8" height="52" rx="4"><animate attributeName="height" values="52;24;52" dur="1.75s" repeatCount="indefinite"/><animate attributeName="y" values="-26;-12;-26" dur="1.75s" repeatCount="indefinite"/></rect>
+<rect x="30" y="-18" width="8" height="36" rx="4"><animate attributeName="height" values="36;58;36" dur="1.55s" repeatCount="indefinite"/><animate attributeName="y" values="-18;-29;-18" dur="1.55s" repeatCount="indefinite"/></rect>
+</g>
+<text y="122" text-anchor="middle" font-family="Verdana, sans-serif" font-size="19" font-weight="700" letter-spacing="3" fill="#c7d2fe">07essi</text>
+</g>
+<rect x="48" y="316" width="1104" height="2" fill="url(#line)" opacity=".75"/>
+<rect width="1200" height="360" rx="28" fill="none" stroke="#ffffff" stroke-opacity=".16"/>
+</g>
+</svg>
