@@ -2,13 +2,21 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7C5,50:F0ABFC,100:A78BFA&height=190&section=header&text=Sanchit%20Sharma&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=%E3%82%88%E3%81%86%E3%81%93%E3%81%9D%20%7C%20Android%20Developer%20%7C%20Building%20VersCall&descAlignY=58&descSize=16&animation=fadeIn" alt="Sanchit Sharma sakura header" width="100%">
 </p>
 
-<p align="center">🌸 ようこそ — welcome to my little corner of GitHub (✿◡‿◡) 🌸</p>
+<p align="center">🎀 🌸 ようこそ — welcome to my little corner of GitHub (✿◡‿◡) 🌸 🎀</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=DB2777&center=true&vCenter=true&width=520&lines=Android+Developer;Building+VersCall;SIP+%C2%B7+VoIP+%C2%B7+Telecom" alt="Android Developer Building VersCall SIP VoIP Telecom">
 </p>
 
-<p align="center"><b>Android developer building VersCall — liquid-glass VoIP for Android.</b></p>
+<p align="center"><b>🧸 Android developer building VersCall — liquid-glass VoIP for Android. 🐾</b></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/%F0%9F%A7%B8%20Cute%20Code-100%25-FFB7C5?style=flat-square" alt="Cute Code">
+  <img src="https://img.shields.io/badge/%F0%9F%90%B1%20Cat%20Approved-%E2%9C%94-F0ABFC?style=flat-square" alt="Cat Approved">
+  <img src="https://img.shields.io/badge/%F0%9F%8E%88%20Powered%20by-Boba%20%F0%9F%A7%8B-A78BFA?style=flat-square" alt="Powered by Boba">
+  <img src="https://img.shields.io/badge/%E2%AD%90%20VersCall-Magic-818CF8?style=flat-square" alt="VersCall Magic">
+  <img src="https://img.shields.io/badge/%F0%9F%8D%93%20Sakura-Mode-DB2777?style=flat-square" alt="Sakura Mode">
+</p>
 
 <p align="center">
   <a href="https://07essi.github.io/VersCall/"><img src="https://img.shields.io/badge/Website-VersCall-DB2777?style=for-the-badge" alt="Website"></a>
@@ -19,11 +27,11 @@
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7C5,50:F0ABFC,100:A78BFA&height=24&section=header" alt="sakura divider" width="100%"></p>
 
-## 🌸 Featured Project — おすすめ
+## 🎀 🌸 Featured Project — おすすめ 🍓
 
 <p align="center"><img src="https://raw.githubusercontent.com/07essi/VersCall/main/assets/logo.png" alt="VersCall logo" width="96"></p>
 
-### VersCall (◕‿◕)
+### 📞 VersCall (◕‿◕) ✨
 
 Liquid-glass VoIP & HD video calling for Android — your fiber landline, in your pocket. Works with JioFiber, AirFiber, Airtel, BSNL, and any generic SIP provider, with native Android Telecom integration and a Rust health doctor.
 
@@ -37,16 +45,16 @@ Liquid-glass VoIP & HD video calling for Android — your fiber landline, in you
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7C5,50:F0ABFC,100:A78BFA&height=24&section=header" alt="sakura divider" width="100%"></p>
 
-## ✨ What I Build — 開発
+## 🧋 ✨ What I Build — 開発 🐱
 
-- **Native Android / Kotlin** — dialer, Telecom calling accounts, and system integration
-- **SIP / VoIP & Telecom** — JioFiber, AirFiber, Airtel, BSNL, and generic SIP provisioning
-- **Rust core** — health diagnostics, live scoring, and automatic reconnect
-- **Liquid-glass UI** — glass themes with dark/light preview
+- 📱 **Native Android / Kotlin** — dialer, Telecom calling accounts, and system integration
+- ☎️ **SIP / VoIP & Telecom** — JioFiber, AirFiber, Airtel, BSNL, and generic SIP provisioning
+- 🦀 **Rust core** — health diagnostics, live scoring, and automatic reconnect
+- 🫧 **Liquid-glass UI** — glass themes with dark/light preview
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7C5,50:F0ABFC,100:A78BFA&height=24&section=header" alt="sakura divider" width="100%"></p>
 
-## 🛠️ Tech Stack — 技術
+## 🎨 🛠️ Tech Stack — 技術 🌈
 
 <p align="center">
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin">
@@ -57,7 +65,7 @@ Liquid-glass VoIP & HD video calling for Android — your fiber landline, in you
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7C5,50:F0ABFC,100:A78BFA&height=24&section=header" alt="sakura divider" width="100%"></p>
 
-## 📊 GitHub Stats — 統計 (≧◡≦)
+## 🐾 📊 GitHub Stats — 統計 (≧◡≦) ⭐
 
 <p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=07essi&theme=tokyonight" alt="Profile details"></p>
 
@@ -72,12 +80,12 @@ Liquid-glass VoIP & HD video calling for Android — your fiber landline, in you
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7C5,50:F0ABFC,100:A78BFA&height=24&section=header" alt="sakura divider" width="100%"></p>
 
-## 🚧 Currently Building — 開発中
+## 🚀 🚧 Currently Building — 開発中 🎈
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=A855F7&center=true&vCenter=true&width=520&lines=VersCall+v1;Liquid+Glass+UI;Native+Android+Telecom" alt="VersCall v1 Liquid Glass UI Native Android Telecom"></p>
 
 VersCall v1 — bringing fiber landline calling to Android with a liquid-glass interface. 頑張ります！
 
-<p align="center">🌸 ありがとう — thanks for visiting! (´｡• ᵕ •｡`) 🌸</p>
+<p align="center">🧸 🌸 ありがとう — thanks for visiting! (´｡• ᵕ •｡`) 🌸 🐱</p>
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7C5,50:F0ABFC,100:A78BFA&height=120&section=footer&animation=fadeIn" alt="sakura footer" width="100%"></p>
