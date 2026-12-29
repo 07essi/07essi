@@ -25,9 +25,7 @@
   <img src="https://komarev.com/ghpvc/?username=07essi&label=Profile%20views&color=DB2777&style=for-the-badge" alt="Profile views">
 </p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7C5,50:F0ABFC,100:A78BFA&height=24&section=header" alt="sakura divider" width="100%"></p>
-
-## 🎀 🌸 Featured Project — osusume 🍓
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7C5,50:F0ABFC,100:A78BFA&height=70&section=header&text=Featured%20Project%20-%20osusume&fontSize=28&fontColor=ffffff&fontAlignY=45&animation=fadeIn" alt="Featured Project - osusume" width="100%"></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/07essi/VersCall/main/assets/logo.png" alt="VersCall logo" width="96"></p>
 
@@ -57,15 +55,17 @@ Liquid-glass VoIP & HD video calling for Android — your fiber landline, in you
 ## 🎨 🛠️ Tech Stack — gijutsu 🌈
 
 <p align="center">
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,rust,linux,git,github,vscode&theme=light" alt="Skill icons: Kotlin, Android Studio, Rust, Linux, Git, GitHub, VS Code">
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin">
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
   <img src="https://img.shields.io/badge/SIP%20%2F%20VoIP-DB2777?style=for-the-badge" alt="SIP VoIP">
 </p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7C5,50:F0ABFC,100:A78BFA&height=24&section=header" alt="sakura divider" width="100%"></p>
-
-## 🐾 📊 GitHub Stats — toukei (≧◡≦) ⭐
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7C5,50:F0ABFC,100:A78BFA&height=70&section=header&text=GitHub%20Stats%20-%20toukei&fontSize=28&fontColor=ffffff&fontAlignY=45&animation=fadeIn" alt="GitHub Stats - toukei" width="100%"></p>
 
 <p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=07essi&theme=tokyonight" alt="Profile details"></p>
 
@@ -86,6 +86,8 @@ Liquid-glass VoIP & HD video calling for Android — your fiber landline, in you
 
 VersCall v1 — bringing fiber landline calling to Android with a liquid-glass interface. Ganbarimasu!
 
-<p align="center">🧸 🌸 arigatou — thanks for visiting! (´｡• ᵕ •｡`) 🌸 🐱</p>
+<p align="center"><img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote"></p>
+
+<p align="center">🧸 🌸 arigatou — thanks for visiting! 🌸 🐱</p>
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7C5,50:F0ABFC,100:A78BFA&height=120&section=footer&animation=fadeIn" alt="sakura footer" width="100%"></p>
