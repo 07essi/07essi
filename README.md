@@ -3,10 +3,6 @@
 </p>
 
 
-<p align="center">
-  <img src="https://media.giphy.com/media/5NE2L7vdWZ9V39Sjq8/giphy.gif" alt="Anime coding" width="320">
-  <img src="https://media.giphy.com/media/LxbjNsuLdpqHi6eyUn/giphy.gif" alt="Anime eyes" width="320">
-</p>
 
 
 <p align="center">
@@ -14,7 +10,11 @@
 </p>
 
 
+
+
 <p align="center"><b>Android developer building VersCall — liquid-glass VoIP for Android.</b></p>
+
+
 
 
 <p align="center">
@@ -25,23 +25,31 @@
 </p>
 
 
+
+
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=24&section=header" alt="divider" width="100%"></p>
+
+
 
 
 ## Featured Project
 
 
+
+
 <p align="center"><img src="https://raw.githubusercontent.com/07essi/VersCall/main/assets/logo.png" alt="VersCall logo" width="96"></p>
+
+
 
 
 ### VersCall
 
 
+
+
 Liquid-glass VoIP & HD video calling for Android — your fiber landline, in your pocket. Works with JioFiber, AirFiber, Airtel, BSNL, and any generic SIP provider, with native Android Telecom integration and a Rust health doctor.
 
 
+
+
 <p align="center"><a href="https://github.com/07essi/VersCall">Repository</a> · <a href="https://07essi.github.io/VersCall/">Website</a> · <a href="https://github.com/07essi/VersCall/releases/tag/v1.0.0">Download v1.0.0</a></p>
-
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/07essi/VersCall/main/assets/screenshots/01-welcome-glass-applock.png" alt="VersCall welcome" width="180">
