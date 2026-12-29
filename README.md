@@ -65,18 +65,20 @@ Liquid-glass VoIP & HD video calling for Android — your fiber landline, in you
   <img src="https://img.shields.io/badge/SIP%20%2F%20VoIP-DB2777?style=for-the-badge" alt="SIP VoIP">
 </p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7C5,50:F0ABFC,100:A78BFA&height=70&section=header&text=GitHub%20Stats%20-%20toukei&fontSize=28&fontColor=ffffff&fontAlignY=45&animation=fadeIn" alt="GitHub Stats - toukei" width="100%"></p>
-
-<p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=07essi&theme=tokyonight" alt="Profile details"></p>
-
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=07essi&theme=tokyonight" alt="Repos per language">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=07essi&theme=tokyonight" alt="Most commit language">
+  <img src="https://img.shields.io/badge/WakaTime-Coding%20Time-DB2777?style=flat-square&logo=wakatime&logoColor=white" alt="WakaTime coding time">
+  <img src="https://img.shields.io/badge/Kotlin-Most%20Used-7F52FF?style=flat-square" alt="Kotlin most used">
+  <img src="https://img.shields.io/badge/Android%20Studio-Daily%20Driver-3DDC84?style=flat-square" alt="Android Studio daily driver">
+  <img src="https://img.shields.io/badge/Rust-Core%20Engine-000000?style=flat-square" alt="Rust core engine">
 </p>
 
-<p align="center"><img src="https://streak-stats.demolab.com/?user=07essi&theme=tokyonight&hide_border=true" alt="GitHub streak"></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7C5,50:F0ABFC,100:A78BFA&height=24&section=header" alt="sakura divider" width="100%"></p>
 
-<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=07essi&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" width="100%"></p>
+## 🐍 Contribution Snake — hebi
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/07essi/07essi/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" width="100%">
+</p>
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB7C5,50:F0ABFC,100:A78BFA&height=24&section=header" alt="sakura divider" width="100%"></p>
 
