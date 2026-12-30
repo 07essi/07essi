@@ -30,6 +30,14 @@
   </picture>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-pipeline-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-pipeline-light.svg">
+    <img src="./assets/profile-pipeline-light.svg" alt="Architecture flow: Kotlin Compose UI to JNI Bridge to Rust Native Core to PJSIP, PipeWire, and FFmpeg" width="100%">
+  </picture>
+</p>
+
 ### Featured Projects
 
 <table>
