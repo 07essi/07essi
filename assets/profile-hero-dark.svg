@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-label="Sanchit Sharma (@07essi) — Android and Systems Developer">
+  <defs>
+    <radialGradient id="pGlowA" cx="12%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#00C4B2" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pGlowB" cx="90%" cy="85%" r="50%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pDots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1.4" fill="#58A6FF" fill-opacity="0.16"/>
+    </pattern>
+    <style>
+      .cursor { animation: blink 1.1s steps(1) infinite; }
+      .dot { animation: breathe 2.6s ease-in-out infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      @keyframes breathe { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+      @media (prefers-reduced-motion: reduce) { .cursor, .dot { animation: none; } }
+    </style>
+  </defs>
+  <rect width="1200" height="280" rx="24" fill="#0D1117"/>
+  <rect width="1200" height="280" rx="24" fill="url(#pDots)"/>
+  <rect width="1200" height="280" rx="24" fill="url(#pGlowA)"/>
+  <rect width="1200" height="280" rx="24" fill="url(#pGlowB)"/>
+  <rect x="1" y="1" width="1198" height="278" rx="23" fill="none" stroke="#30363D" stroke-width="1.5"/>
+
+  <rect x="56" y="48" width="210" height="30" rx="15" fill="#161B22" stroke="#30363D"/>
+  <circle class="dot" cx="74" cy="63" r="4" fill="#34D399"/>
+  <text x="86" y="67.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" fill="#E6EDF3">@07essi · open source</text>
+
+  <text x="56" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="58" font-weight="800" letter-spacing="-2" fill="#F0F6FC">Sanchit Sharma<tspan class="cursor" fill="#2DD4BF">_</tspan></text>
+  <text x="56" y="182" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="500" fill="#8B949E">Android &amp; Systems Developer — Kotlin, Jetpack Compose, Rust &amp; SIP</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">
+    <rect x="56" y="212" width="134" height="30" rx="15" fill="#161B22" stroke="#2DD4BF" stroke-opacity="0.35"/>
+    <text x="123" y="231.5" text-anchor="middle" fill="#99F6E4">VersCall v1.0.3</text>
+    <rect x="202" y="212" width="118" height="30" rx="15" fill="#161B22" stroke="#FB923C" stroke-opacity="0.35"/>
+    <text x="261" y="231.5" text-anchor="middle" fill="#FDBA74">Rust Native</text>
+    <rect x="332" y="212" width="132" height="30" rx="15" fill="#161B22" stroke="#58A6FF" stroke-opacity="0.35"/>
+    <text x="398" y="231.5" text-anchor="middle" fill="#A5D6FF">PJSIP / VoIP</text>
+    <rect x="476" y="212" width="102" height="30" rx="15" fill="#161B22" stroke="#30363D"/>
+    <text x="527" y="231.5" text-anchor="middle" fill="#C9D1D9">Linux</text>
+  </g>
+</svg>
