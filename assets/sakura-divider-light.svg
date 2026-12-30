@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 44" role="img" aria-label="Sakura petal divider">
+  <defs>
+    <path id="dvPetalL" d="M0,-6 C3,-5 5,-1 3,4 C1,7 0,6 -1,4 C-4,0 -3,-5 0,-6 Z"/>
+    <linearGradient id="dvLineL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DB2777" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#DB2777" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#DB2777" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .dp1 { animation: breeze 8s ease-in-out infinite; }
+      .dp2 { animation: breeze 9.5s ease-in-out infinite -3s; }
+      .dp3 { animation: breeze 7.2s ease-in-out infinite -1.5s; }
+      @keyframes breeze { 0%, 100% { transform: translate(0px,0px) rotate(0deg); } 50% { transform: translate(18px,-3px) rotate(18deg); } }
+      @media (prefers-reduced-motion: reduce) { .dp1, .dp2, .dp3 { animation: none; } }
+    </style>
+  </defs>
+  <line x1="80" y1="22" x2="1120" y2="22" stroke="url(#dvLineL)" stroke-width="1.5"/>
+  <g class="dp1"><use href="#dvPetalL" fill="#F472B6" transform="translate(280,18) rotate(35)"/></g>
+  <g class="dp2"><use href="#dvPetalL" fill="#EC4899" transform="translate(600,22) rotate(-25) scale(1.15)"/></g>
+  <g class="dp3"><use href="#dvPetalL" fill="#F9A8D4" transform="translate(910,20) rotate(52)"/></g>
+</svg>

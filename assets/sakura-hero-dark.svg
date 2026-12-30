@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Sanchit Sharma — moonlit sakura banner">
+  <defs>
+    <clipPath id="skClipD"><rect width="1200" height="320" rx="24"/></clipPath>
+    <mask id="crescentD">
+      <rect x="750" y="30" width="140" height="140" fill="white"/>
+      <circle cx="831" cy="84" r="36" fill="black"/>
+    </mask>
+    <linearGradient id="skyD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#140C1C"/>
+      <stop offset="48%" stop-color="#231229"/>
+      <stop offset="100%" stop-color="#381A33"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FDE2E9" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#F472B6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#140C1C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blossomD" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FFD6E7"/>
+      <stop offset="58%" stop-color="#F48FB1"/>
+      <stop offset="100%" stop-color="#C2185B" stop-opacity="0.85"/>
+    </radialGradient>
+    <radialGradient id="blossomD2" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FCE7F3"/>
+      <stop offset="65%" stop-color="#F9A8D4"/>
+      <stop offset="100%" stop-color="#BE185D" stop-opacity="0.80"/>
+    </radialGradient>
+    <linearGradient id="hillD1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A1D3D" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#241022"/>
+    </linearGradient>
+    <linearGradient id="hillD2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6B214A" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#2A1127"/>
+    </linearGradient>
+    <path id="petal" d="M0,-9 C4,-8 7,-2 4,6 C2,10 0,8 -1,6 C-5,0 -4,-7 0,-9 Z"/>
+    <g id="flowerD">
+      <ellipse cx="0" cy="-10" rx="5.6" ry="8.5" fill="url(#blossomD)" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-10" rx="5.6" ry="8.5" fill="url(#blossomD2)" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-10" rx="5.6" ry="8.5" fill="url(#blossomD)" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-10" rx="5.6" ry="8.5" fill="url(#blossomD2)" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-10" rx="5.6" ry="8.5" fill="url(#blossomD)" transform="rotate(288)"/>
+      <circle cx="0" cy="0" r="3.4" fill="#881337"/>
+      <circle cx="0" cy="-4.5" r="0.9" fill="#FDE68A"/>
+      <circle cx="4.2" cy="-1.2" r="0.9" fill="#FDE68A"/>
+      <circle cx="2.6" cy="3.6" r="0.9" fill="#FDE68A"/>
+      <circle cx="-2.6" cy="3.6" r="0.9" fill="#FDE68A"/>
+      <circle cx="-4.2" cy="-1.2" r="0.9" fill="#FDE68A"/>
+    </g>
+    <style>
+      .sway { animation: branchSway 7.5s ease-in-out infinite; transform-origin: 1200px 60px; }
+      .p1 { animation: fallA 9.5s linear infinite; }
+      .p2 { animation: fallB 11s linear infinite -3.2s; }
+      .p3 { animation: fallC 8.5s linear infinite -5.1s; }
+      .p4 { animation: fallD 12s linear infinite -1.8s; }
+      .p5 { animation: fallE 10s linear infinite -7.0s; }
+      .p6 { animation: fallF 9s linear infinite -4.0s; }
+      .star { animation: twinkle 3.6s ease-in-out infinite; }
+      .star2 { animation: twinkle 4.4s ease-in-out infinite -1.8s; }
+      @keyframes branchSway { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-1.4deg); } }
+      @keyframes fallA { 0% { transform: translate(980px,-20px) rotate(10deg); opacity: 0; } 12% { opacity: 0.92; } 88% { opacity: 0.85; } 100% { transform: translate(760px,340px) rotate(220deg); opacity: 0; } }
+      @keyframes fallB { 0% { transform: translate(850px,-20px) rotate(-20deg); opacity: 0; } 15% { opacity: 0.85; } 85% { opacity: 0.78; } 100% { transform: translate(600px,340px) rotate(180deg); opacity: 0; } }
+      @keyframes fallC { 0% { transform: translate(1110px,30px) rotate(40deg); opacity: 0; } 14% { opacity: 0.9; } 85% { opacity: 0.75; } 100% { transform: translate(890px,340px) rotate(-170deg); opacity: 0; } }
+      @keyframes fallD { 0% { transform: translate(710px,-20px) rotate(5deg); opacity: 0; } 12% { opacity: 0.75; } 85% { opacity: 0.65; } 100% { transform: translate(470px,340px) rotate(250deg); opacity: 0; } }
+      @keyframes fallE { 0% { transform: translate(520px,-20px) rotate(-35deg); opacity: 0; } 18% { opacity: 0.60; } 84% { opacity: 0.50; } 100% { transform: translate(290px,340px) rotate(160deg); opacity: 0; } }
+      @keyframes fallF { 0% { transform: translate(1060px,-10px) rotate(25deg); opacity: 0; } 15% { opacity: 0.88; } 88% { opacity: 0.75; } 100% { transform: translate(830px,340px) rotate(290deg); opacity: 0; } }
+      @keyframes twinkle { 0%, 100% { opacity: 0.85; } 50% { opacity: 0.28; } }
+      @media (prefers-reduced-motion: reduce) {
+        .sway, .p1, .p2, .p3, .p4, .p5, .p6, .star, .star2 { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#skClipD)">
+    <rect width="1200" height="320" fill="url(#skyD)"/>
+
+    <!-- Soft stars -->
+    <circle class="star" cx="120" cy="48" r="1.4" fill="#FDE2E9"/>
+    <circle class="star2" cx="310" cy="36" r="1.1" fill="#FBCFE8"/>
+    <circle class="star" cx="480" cy="64" r="1.6" fill="#FFFFFF"/>
+    <circle class="star2" cx="635" cy="40" r="1.2" fill="#FDE68A"/>
+    <circle class="star" cx="215" cy="96" r="1.0" fill="#FBCFE8"/>
+    <circle class="star2" cx="560" cy="118" r="1.1" fill="#FFFFFF"/>
+    <circle class="star" cx="760" cy="52" r="1.3" fill="#FBCFE8"/>
+
+    <!-- Moon (true SVG crescent mask!) -->
+    <circle cx="815" cy="94" r="145" fill="url(#moonGlow)"/>
+    <circle cx="815" cy="94" r="42" fill="#FFF1F5" fill-opacity="0.94" mask="url(#crescentD)"/>
+
+    <!-- Distant layered misty hills -->
+    <path d="M0,256 Q220,218 460,248 T920,236 T1200,246 L1200,320 L0,320 Z" fill="url(#hillD1)"/>
+    <path d="M0,282 Q280,252 560,276 T1200,262 L1200,320 L0,320 Z" fill="url(#hillD2)"/>
+    <path d="M0,302 Q340,286 700,300 T1200,294 L1200,320 L0,320 Z" fill="#F472B6" fill-opacity="0.16"/>
+
+    <!-- Graceful sakura branch curving from top-right -->
+    <g class="sway">
+      <path d="M1220,58 C1135,66 1058,92 982,126 C928,150 878,162 820,174" fill="none" stroke="#3B1A2A" stroke-width="11" stroke-linecap="round"/>
+      <path d="M1070,88 C1028,60 978,44 922,40" fill="none" stroke="#3B1A2A" stroke-width="6.5" stroke-linecap="round"/>
+      <path d="M1018,112 C986,158 958,194 926,226" fill="none" stroke="#3B1A2A" stroke-width="5.5" stroke-linecap="round"/>
+      <path d="M1126,74 C1098,118 1084,158 1072,196" fill="none" stroke="#3B1A2A" stroke-width="5" stroke-linecap="round"/>
+      <path d="M960,136 C936,112 908,96 876,90" fill="none" stroke="#3B1A2A" stroke-width="4" stroke-linecap="round"/>
+
+      <!-- Detailed multi-petal cherry blossom clusters -->
+      <use href="#flowerD" transform="translate(1134,54) scale(1.28)"/>
+      <use href="#flowerD" transform="translate(1078,90) scale(1.42)"/>
+      <use href="#flowerD" transform="translate(1038,54) scale(1.08)"/>
+      <use href="#flowerD" transform="translate(972,42) scale(1.20)"/>
+      <use href="#flowerD" transform="translate(920,42) scale(0.95)"/>
+      <use href="#flowerD" transform="translate(1012,120) scale(1.32)"/>
+      <use href="#flowerD" transform="translate(958,144) scale(1.18)"/>
+      <use href="#flowerD" transform="translate(904,104) scale(1.02)"/>
+      <use href="#flowerD" transform="translate(866,162) scale(1.12)"/>
+      <use href="#flowerD" transform="translate(822,175) scale(0.86)"/>
+      <use href="#flowerD" transform="translate(946,192) scale(1.05)"/>
+      <use href="#flowerD" transform="translate(922,226) scale(0.82)"/>
+      <use href="#flowerD" transform="translate(1096,128) scale(1.22)"/>
+      <use href="#flowerD" transform="translate(1074,174) scale(1.06)"/>
+      <use href="#flowerD" transform="translate(1152,102) scale(1.16)"/>
+      <use href="#flowerD" transform="translate(1148,154) scale(0.92)"/>
+      <use href="#flowerD" transform="translate(1042,164) scale(0.84)"/>
+      <use href="#flowerD" transform="translate(888,136) scale(0.76)"/>
+      <use href="#flowerD" transform="translate(1016,80) scale(0.88)"/>
+    </g>
+
+    <!-- Drifting falling petals -->
+    <use href="#petal" class="p1" fill="#F9A8D4" transform="scale(0.9)"/>
+    <use href="#petal" class="p2" fill="#F472B6" transform="scale(0.75)"/>
+    <use href="#petal" class="p3" fill="#FDE2E9" transform="scale(1.0)"/>
+    <use href="#petal" class="p4" fill="#F9A8D4" transform="scale(0.68)"/>
+    <use href="#petal" class="p5" fill="#FBCFE8" transform="scale(0.82)"/>
+    <use href="#petal" class="p6" fill="#F472B6" transform="scale(0.85)"/>
+
+    <!-- Subtle resting petals (visible even on static frame-0 capture) -->
+    <use href="#petal" fill="#F9A8D4" fill-opacity="0.85" transform="translate(722,210) rotate(48) scale(0.85)"/>
+    <use href="#petal" fill="#F472B6" fill-opacity="0.80" transform="translate(612,248) rotate(-32) scale(0.72)"/>
+    <use href="#petal" fill="#FDE2E9" fill-opacity="0.85" transform="translate(884,268) rotate(68) scale(0.78)"/>
+    <use href="#petal" fill="#FBCFE8" fill-opacity="0.72" transform="translate(598,108) rotate(22) scale(0.66)"/>
+    <use href="#petal" fill="#F472B6" fill-opacity="0.70" transform="translate(1024,236) rotate(-55) scale(0.80)"/>
+
+    <!-- Typography -->
+    <text x="64" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="58" font-weight="800" letter-spacing="-1.6" fill="#FFF1F5">Sanchit Sharma</text>
+    <rect x="64" y="156" width="68" height="4" rx="2" fill="#F472B6"/>
+    <text x="64" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="600" fill="#FBCFE8">Android dev · Kotlin · Rust · SIP</text>
+    <text x="64" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="400" fill="#E9D5FF">Building VersCall and small tools for music and Discord.</text>
+    <text x="64" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="500" fill="#F9A8D4">@07essi · 07essi.github.io</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="318" rx="23" fill="none" stroke="#F472B6" stroke-opacity="0.28" stroke-width="1.5"/>
+</svg>

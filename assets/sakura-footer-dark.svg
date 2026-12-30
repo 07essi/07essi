@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" role="img" aria-label="Thanks for visiting — @07essi">
+  <defs>
+    <clipPath id="sfClipD"><rect width="1200" height="120" rx="20"/></clipPath>
+    <linearGradient id="sfBgD" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#190E20"/>
+      <stop offset="50%" stop-color="#28142C"/>
+      <stop offset="100%" stop-color="#190E20"/>
+    </linearGradient>
+    <path id="sfPetalD" d="M0,-7 C3,-6 5,-2 3,5 C1,8 0,6 -1,5 C-4,0 -3,-6 0,-7 Z"/>
+    <g id="sfBlD">
+      <ellipse cx="0" cy="-7" rx="4" ry="6" fill="#F48FB1" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-7" rx="4" ry="6" fill="#FBCFE8" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-7" rx="4" ry="6" fill="#F48FB1" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-7" rx="4" ry="6" fill="#FBCFE8" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-7" rx="4" ry="6" fill="#F48FB1" transform="rotate(288)"/>
+      <circle cx="0" cy="0" r="2.4" fill="#881337"/>
+    </g>
+    <style>
+      .fpd1 { animation: fp 7.5s ease-in-out infinite; }
+      .fpd2 { animation: fp 9s ease-in-out infinite -2.5s; }
+      @keyframes fp { 0%, 100% { transform: translateY(0px) rotate(0deg); } 50% { transform: translateY(8px) rotate(22deg); } }
+      @media (prefers-reduced-motion: reduce) { .fpd1, .fpd2 { animation: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#sfClipD)">
+    <rect width="1200" height="120" fill="url(#sfBgD)"/>
+    <path d="M0,96 Q300,72 600,92 T1200,82 L1200,120 L0,120 Z" fill="#F472B6" fill-opacity="0.14"/>
+    <path d="M-10,36 Q65,44 132,70" fill="none" stroke="#3B1A2A" stroke-width="5" stroke-linecap="round"/>
+    <use href="#sfBlD" transform="translate(36,42) scale(1.1)"/>
+    <use href="#sfBlD" transform="translate(88,54) scale(0.95)"/>
+    <use href="#sfBlD" transform="translate(124,72) scale(0.8)"/>
+    <path d="M1210,36 Q1135,44 1068,70" fill="none" stroke="#3B1A2A" stroke-width="5" stroke-linecap="round"/>
+    <use href="#sfBlD" transform="translate(1164,42) scale(1.1)"/>
+    <use href="#sfBlD" transform="translate(1112,54) scale(0.95)"/>
+    <use href="#sfBlD" transform="translate(1076,72) scale(0.8)"/>
+    <g class="fpd1"><use href="#sfPetalD" fill="#F9A8D4" transform="translate(220,38) rotate(32)"/></g>
+    <g class="fpd2"><use href="#sfPetalD" fill="#F472B6" transform="translate(970,34) rotate(-28)"/></g>
+    <text x="600" y="56" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="23" font-weight="700" fill="#FFF1F5">Thanks for visiting</text>
+    <text x="600" y="82" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#F9A8D4">@07essi · Android · Kotlin · Rust · SIP</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="118" rx="19" fill="none" stroke="#F472B6" stroke-opacity="0.26" stroke-width="1.2"/>
+</svg>

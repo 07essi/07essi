@@ -1,96 +1,54 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-hero-light.svg">
-    <img src="./assets/profile-hero-light.svg" alt="Sanchit Sharma (@07essi) — Android & Systems Developer" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sakura-hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sakura-hero-light.svg">
+    <img src="./assets/sakura-hero-light.svg" alt="Sanchit Sharma — Android dev" width="100%">
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://07essi.github.io/"><img src="https://img.shields.io/badge/Portfolio-07essi.github.io-0F172A?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio Website"></a>
-  <a href="https://07essi.github.io/VersCall/"><img src="https://img.shields.io/badge/VersCall-Live%20Site-007A6E?style=flat-square&logo=googlechrome&logoColor=white" alt="VersCall Live Website"></a>
-  <a href="https://github.com/07essi/VersCall/releases/latest"><img src="https://img.shields.io/github/v/release/07essi/VersCall?label=Latest%20Release&style=flat-square&color=047857" alt="VersCall Latest Release"></a>
-  <a href="https://github.com/07essi?tab=repositories"><img src="https://img.shields.io/github/stars/07essi?affiliations=OWNER&style=flat-square&label=Stars&color=C2410C" alt="Total Stars"></a>
-  <a href="https://github.com/07essi?tab=followers"><img src="https://img.shields.io/github/followers/07essi?style=flat-square&label=Followers&color=1D4ED8" alt="Followers"></a>
+  <a href="https://07essi.github.io/">Website</a> ·
+  <a href="https://07essi.github.io/VersCall/">VersCall</a> ·
+  <a href="https://github.com/07essi/VersCall/releases/latest">Latest Release</a> ·
+  <a href="https://github.com/07essi/VersCall/discussions">Discussions</a>
 </p>
 
-<p align="center">
-  <sub>Native Android apps &amp; low-latency systems tooling — crafted with <b>Kotlin</b>, <b>Jetpack Compose</b>, <b>Rust</b> &amp; <b>C++</b>.<br>Open-source, local-first, and obsessed with software that feels instant.</sub>
-</p>
+## 🌸 About
 
----
-
-### What I Build
+I make Android apps, mostly [**VersCall**](https://github.com/07essi/VersCall) — it lets you use a fiber landline number right from your phone with HD calls, Compose UI, and a Rust core. I also build tools for music, camera metadata, and Discord.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-focus-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-focus-light.svg">
-    <img src="./assets/profile-focus-light.svg" alt="Focus areas: Native Android Compose UI, Rust and Real-Time Media, Local-First Tooling" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sakura-divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sakura-divider-light.svg">
+    <img src="./assets/sakura-divider-light.svg" alt="" width="100%">
   </picture>
 </p>
+
+## 🌸 Projects
+
+- [**VersCall**](https://github.com/07essi/VersCall) — fiber landline & HD video calls on Android (`Kotlin`, `Compose`, `Rust`, `PJSIP`). ([Website](https://07essi.github.io/VersCall/))
+- [**Vers-Spotify**](https://github.com/07essi/Vers-Spotify) — Android music app based on BitChord, with Spotify, Discord VR status & Rust core. (`Kotlin`, `Rust`)
+- [**MetaLens**](https://github.com/07essi/MetaLens) — camera HUD & EXIF/XMP photo metadata editor for Ray-Ban Meta & Oakley smart glasses. (`Kotlin`, `Compose`)
+- [**VersMusic**](https://github.com/07essi/VersMusic) — desktop/web music player with PipeWire audio and synced LRCLIB lyrics. (`Python`, `PipeWire`)
+- [**VersBot**](https://github.com/07essi/VersBot) — Discord music bot & In-App Activity with synced playback and lyrics. (`Python`)
+- [**discord-rpc-suite**](https://github.com/07essi/discord-rpc-suite) — zero-dependency web studio, status cycler & CLI for Discord Rich Presence. (`Node.js`)
+- [**jio-pc-dialer**](https://github.com/07essi/jio-pc-dialer) — use a JioFiber landline from a Linux PC. (`C++`, `Qt`, `Python`)
+- [**chess-mcp**](https://github.com/07essi/chess-mcp) — MCP server & browser extension for Chess.com and Lichess. (`JavaScript`, `MCP`)
+- [**HLS-Downloader**](https://github.com/07essi/HLS-Downloader) — local web app for accessible HLS `.m3u8`/`.ts` streams with optional MP4 remux. (`Python`, `FFmpeg`)
+- [**Discord-AI-Selfbot**](https://github.com/07essi/Discord-AI-Selfbot) — AI chat selfbot for Discord (Groq/OpenAI) with custom personas and VC support. (`Python`)
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-pipeline-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-pipeline-light.svg">
-    <img src="./assets/profile-pipeline-light.svg" alt="Architecture flow: Kotlin Compose UI to JNI Bridge to Rust Native Core to PJSIP, PipeWire, and FFmpeg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sakura-divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sakura-divider-light.svg">
+    <img src="./assets/sakura-divider-light.svg" alt="" width="100%">
   </picture>
 </p>
 
-### Featured Projects
+## 🌸 What I use
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/07essi/VersCall"><strong>VersCall</strong></a> <sup><code>FLAGSHIP</code></sup><br>
-      <sub>Zero-lag Liquid Glass VoIP &amp; HD video calling for JioFiber, AirFiber, Airtel, BSNL &amp; generic SIP — powered by a native Rust core (<code>verscall-core</code>) and PJSIP C++.</sub><br><br>
-      <code>Kotlin</code> <code>Compose</code> <code>Rust</code> <code>PJSIP</code><br>
-      <a href="https://07essi.github.io/VersCall/">Website</a> · <a href="https://github.com/07essi/VersCall/releases/latest">Release</a> · <a href="https://github.com/07essi/VersCall">Source</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/07essi/Vers-Spotify"><strong>Vers-Spotify</strong></a><br>
-      <sub>Android music client (GPL-3.0 fork of BitChord) integrating Spotify playback, Discord VR status, and a native Rust performance core.</sub><br><br>
-      <code>Kotlin</code> <code>Rust</code> <code>Android</code><br>
-      <a href="https://github.com/07essi/Vers-Spotify">Repository</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/07essi/MetaLens"><strong>MetaLens</strong></a><br>
-      <sub>Android camera HUD &amp; EXIF/XMP metadata studio built for Ray-Ban Meta and Oakley smart glasses.</sub><br><br>
-      <code>Kotlin</code> <code>Compose</code> <code>Camera2</code><br>
-      <a href="https://github.com/07essi/MetaLens">Repository</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/07essi/jio-pc-dialer"><strong>jio-pc-dialer</strong></a><br>
-      <sub>Desktop JioFiber LAN SIP landline dialer for Linux with native PJSIP media, Qt interface, and Python discovery tooling.</sub><br><br>
-      <code>C++</code> <code>Qt</code> <code>Python</code> <code>PJSIP</code><br>
-      <a href="https://github.com/07essi/jio-pc-dialer">Repository</a>
-    </td>
-  </tr>
-</table>
-
-### More Open-Source Tools
-
-| Project | What it does | Stack |
-| :--- | :--- | :--- |
-| [**VersMusic**](https://github.com/07essi/VersMusic) | Spotify OAuth PKCE desktop &amp; web player with native PipeWire audio and synced LRCLIB lyrics | `Python` `PipeWire` |
-| [**VersBot**](https://github.com/07essi/VersBot) | Discord In-App Activity &amp; music bot with WebSocket party sync and synced lyrics | `Python` `WebSockets` |
-| [**discord-rpc-suite**](https://github.com/07essi/discord-rpc-suite) | Zero-dependency Discord Rich Presence web studio, status cycler &amp; CLI | `JavaScript` `Node.js` |
-| [**chess-mcp**](https://github.com/07essi/chess-mcp) | MCP server &amp; Chrome/Brave MV3 extension for Chess.com and Lichess with AI coach overlays | `JavaScript` `MCP` |
-| [**HLS-Downloader**](https://github.com/07essi/HLS-Downloader) | Local web app for accessible HLS `.m3u8` / `.ts` streams with optional FFmpeg MP4 remux | `Python` `FFmpeg` |
-| [**tor-on-linux**](https://github.com/07essi/tor-on-linux) | Concise reference guide for installing, running, and verifying Tor on Linux | `Linux` `Docs` |
-
-### Tech Stack
-
-| Layer | Tools |
-| :--- | :--- |
-| **Mobile &amp; UI** | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=0A0F14) ![Material 3](https://img.shields.io/badge/Material%203-007A6E?style=flat-square&logo=materialdesign&logoColor=white) |
-| **Systems &amp; Media** | ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B%20%2F%20PJSIP-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=0A0F14) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white) |
-| **Scripting &amp; Web** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=0A0F14) ![HTML5](https://img.shields.io/badge/WebGL%20%2F%20CSS-E34F26?style=flat-square&logo=html5&logoColor=white) |
-
-### Contribution Activity
+Kotlin & Jetpack Compose for Android apps, Rust when something needs to feel instant, C++ for PJSIP media, and Python/Node.js for tools on Linux.
 
 <p align="center">
   <picture>
@@ -102,8 +60,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-footer-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-footer-light.svg">
-    <img src="./assets/profile-footer-light.svg" alt="Local-first software. Built to feel instant. @07essi" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sakura-footer-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sakura-footer-light.svg">
+    <img src="./assets/sakura-footer-light.svg" alt="Thanks for visiting" width="100%">
   </picture>
 </p>
