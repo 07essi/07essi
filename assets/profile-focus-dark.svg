@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 184" role="img" aria-label="Three engineering focus areas: Native Android UI, Rust and Low-Latency Media, Local-First Dev Tooling">
+  <defs>
+    <linearGradient id="cRimD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6EDF3" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#30363D" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#E6EDF3" stop-opacity="0.14"/>
+    </linearGradient>
+    <linearGradient id="cBgD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#161B22"/>
+      <stop offset="100%" stop-color="#0F141B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1 -->
+  <rect x="2" y="4" width="384" height="176" rx="20" fill="url(#cBgD)" stroke="url(#cRimD)" stroke-width="1.2"/>
+  <rect x="26" y="28" width="44" height="24" rx="12" fill="#042F2E" stroke="#2DD4BF" stroke-opacity="0.45"/>
+  <text x="48" y="44.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#99F6E4">01</text>
+  <text x="82" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#2DD4BF">ANDROID &amp; UI CRAFT</text>
+  <text x="26" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="700" fill="#F0F6FC">Native Compose Experiences</text>
+  <text x="26" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#9DA7B3">Material 3 Expressive, AGSL / Liquid Glass</text>
+  <text x="26" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#9DA7B3">shaders, Android Telecom &amp; Camera2 HUDs.</text>
+  <text x="26" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#7EE787">VersCall · MetaLens · Vers-Spotify</text>
+
+  <!-- Card 2 -->
+  <rect x="408" y="4" width="384" height="176" rx="20" fill="url(#cBgD)" stroke="url(#cRimD)" stroke-width="1.2"/>
+  <rect x="432" y="28" width="44" height="24" rx="12" fill="#2A180D" stroke="#FB923C" stroke-opacity="0.45"/>
+  <text x="454" y="44.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#FDBA74">02</text>
+  <text x="488" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#FB923C">RUST &amp; REAL-TIME MEDIA</text>
+  <text x="432" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="700" fill="#F0F6FC">Hot-Path Native Cores</text>
+  <text x="432" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#9DA7B3">JNI Rust libraries, O(1) T9 indexing, PJSIP</text>
+  <text x="432" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#9DA7B3">VoIP stacks, PipeWire audio &amp; C++/Qt dialers.</text>
+  <text x="432" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#FDBA74">verscall-core · jio-pc-dialer · VersMusic</text>
+
+  <!-- Card 3 -->
+  <rect x="814" y="4" width="384" height="176" rx="20" fill="url(#cBgD)" stroke="url(#cRimD)" stroke-width="1.2"/>
+  <rect x="838" y="28" width="44" height="24" rx="12" fill="#0F2038" stroke="#58A6FF" stroke-opacity="0.45"/>
+  <text x="860" y="44.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#A5D6FF">03</text>
+  <text x="894" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#58A6FF">LOCAL-FIRST TOOLING</text>
+  <text x="838" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="700" fill="#F0F6FC">Utilities Without Lock-In</text>
+  <text x="838" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#9DA7B3">MCP servers, browser extensions, WebSocket</text>
+  <text x="838" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#9DA7B3">party sync, Discord RPC &amp; HLS/FFmpeg tools.</text>
+  <text x="838" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#A5D6FF">chess-mcp · VersBot · HLS-Downloader</text>
+</svg>
