@@ -7,11 +7,11 @@
 </p>
 
 <p align="center">
+  <a href="https://07essi.github.io/"><img src="https://img.shields.io/badge/Portfolio-07essi.github.io-0F172A?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio Website"></a>
   <a href="https://07essi.github.io/VersCall/"><img src="https://img.shields.io/badge/VersCall-Live%20Site-007A6E?style=flat-square&logo=googlechrome&logoColor=white" alt="VersCall Live Website"></a>
   <a href="https://github.com/07essi/VersCall/releases/latest"><img src="https://img.shields.io/github/v/release/07essi/VersCall?label=Latest%20Release&style=flat-square&color=047857" alt="VersCall Latest Release"></a>
   <a href="https://github.com/07essi?tab=repositories"><img src="https://img.shields.io/github/stars/07essi?affiliations=OWNER&style=flat-square&label=Stars&color=C2410C" alt="Total Stars"></a>
   <a href="https://github.com/07essi?tab=followers"><img src="https://img.shields.io/github/followers/07essi?style=flat-square&label=Followers&color=1D4ED8" alt="Followers"></a>
-  <a href="https://github.com/07essi/VersCall/discussions"><img src="https://img.shields.io/badge/Q%26A-Discussions-334155?style=flat-square" alt="VersCall Discussions"></a>
 </p>
 
 <p align="center">
